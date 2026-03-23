@@ -1,0 +1,33 @@
+2026-03-22 20:42:17.435 [JavaFX Application Thread] INFO  br.com.pdv.util.DatabaseConnection - Schema inicializado com sucesso.
+2026-03-22 20:42:17.436 [JavaFX Application Thread] INFO  br.com.pdv.util.DatabaseConnection - Banco SQLite inicializado em pdv.db
+2026-03-22 20:42:17.436 [JavaFX Application Thread] INFO  b.com.pdv.application.PDVApplication - Banco de dados inicializado
+2026-03-22 20:42:18.168 [JavaFX Application Thread] INFO  b.com.pdv.application.PDVApplication - Tela de login exibida
+2026-03-22 20:42:26.483 [JavaFX Application Thread] INFO  br.com.pdv.dao.UsuarioDAO - Usuário encontrado - Login: admin
+2026-03-22 20:42:26.486 [JavaFX Application Thread] INFO  br.com.pdv.util.Sessao - Sessão iniciada: Administrador [ADMIN]
+2026-03-22 20:42:26.805 [JavaFX Application Thread] INFO  b.com.pdv.controller.LoginController - Tela principal aberta para: Administrador
+2026-03-22 20:44:19.330 [JavaFX Application Thread] INFO  br.com.pdv.dao.ProdutoDAO - Produto criado: QUEIJO MEIA CURA
+2026-03-22 20:44:43.879 [JavaFX Application Thread] WARN  b.c.p.controller.ProdutosController - Recurso não encontrado: /br/com/pdv/gui/views/NovoProduto.fxml
+2026-03-22 20:45:31.257 [JavaFX Application Thread] INFO  br.com.pdv.util.Sessao - Sessão encerrada: Administrador
+2026-03-22 20:45:31.260 [JavaFX Application Thread] INFO  br.com.pdv.util.DatabaseConnection - Conexão SQLite fechada.
+2026-03-22 20:45:31.260 [JavaFX Application Thread] INFO  b.com.pdv.application.PDVApplication - Aplicação encerrada
+2026-03-22 20:46:17.929 [JavaFX Application Thread] INFO  br.com.pdv.util.DatabaseConnection - Schema inicializado com sucesso.
+2026-03-22 20:46:17.930 [JavaFX Application Thread] INFO  br.com.pdv.util.DatabaseConnection - Banco SQLite inicializado em pdv.db
+2026-03-22 20:46:17.930 [JavaFX Application Thread] INFO  b.com.pdv.application.PDVApplication - Banco de dados inicializado
+2026-03-22 20:46:18.457 [JavaFX Application Thread] INFO  b.com.pdv.application.PDVApplication - Tela de login exibida
+2026-03-22 20:46:28.803 [JavaFX Application Thread] INFO  br.com.pdv.dao.UsuarioDAO - Usuário encontrado - Login: admin
+2026-03-22 20:46:28.804 [JavaFX Application Thread] INFO  br.com.pdv.util.Sessao - Sessão iniciada: Administrador [ADMIN]
+2026-03-22 20:46:29.171 [JavaFX Application Thread] INFO  b.com.pdv.controller.LoginController - Tela principal aberta para: Administrador
+2026-03-22 20:46:52.770 [JavaFX Application Thread] WARN  b.c.p.controller.ProdutosController - Recurso não encontrado: /br/com/pdv/gui/views/NovoProduto.fxml
+2026-03-22 20:48:46.088 [JavaFX Application Thread] WARN  b.c.p.controller.ProdutosController - Recurso não encontrado: /br/com/pdv/gui/views/NovoProduto.fxml
+2026-03-22 20:49:23.002 [JavaFX Application Thread] WARN  b.c.p.controller.ProdutosController - Recurso não encontrado: /br/com/pdv/gui/views/NovoProduto.fxml
+2026-03-22 20:50:09.447 [JavaFX Application Thread] INFO  br.com.pdv.util.Sessao - Sessão encerrada: Administrador
+2026-03-22 20:50:09.452 [JavaFX Application Thread] INFO  br.com.pdv.util.DatabaseConnection - Conexão SQLite fechada.
+2026-03-22 20:50:09.452 [JavaFX Application Thread] INFO  b.com.pdv.application.PDVApplication - Aplicação encerrada
+2026-03-22 21:23:57.815 [main] INFO  br.com.pdv.util.DatabaseConnection - Schema inicializado com sucesso.
+2026-03-22 21:23:57.817 [main] INFO  br.com.pdv.util.DatabaseConnection - Banco SQLite inicializado em pdv.db
+2026-03-22 21:23:57.878 [main] INFO  br.com.pdv.dao.ProdutoDAO - Produto criado: Produto Teste 001
+2026-03-22 21:23:57.881 [main] INFO  br.com.pdv.dao.ProdutoDAO - Produto criado: Produto Teste 002
+2026-03-22 21:23:58.497 [main] INFO  br.com.pdv.dao.ProdutoDAO - Produto criado: Produto Teste 003
+2026-03-22 21:23:58.513 [main] INFO  br.com.pdv.dao.ProdutoDAO - Produto criado: Produto Teste 004
+2026-03-22 21:23:58.525 [main] INFO  br.com.pdv.dao.ProdutoDAO - Produto criado: Produto Teste 005
+2026-03-22 21:23:58.576 [main] INFO  br.com.pdv.dao.ProdutoDAO - Produto criado: Produto Teste LOW

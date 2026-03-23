@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="br.com.pdv.controller.NovoUsuarioController"
+    minWidth="400" minHeight="380">
+
+  <top>
+    <HBox alignment="CENTER" style="-fx-background-color:#1b2a3b;-fx-padding:16 20;">
+      <Label fx:id="tituloLabel" text="Novo Usuário"
+          style="-fx-text-fill:white;-fx-font-size:18;-fx-font-weight:bold;"/>
+    </HBox>
+  </top>
+
+  <center>
+    <ScrollPane fitToWidth="true" hbarPolicy="NEVER">
+      <GridPane hgap="12" vgap="14">
+        <padding><Insets top="20" right="24" bottom="10" left="24"/></padding>
+        <columnConstraints>
+          <ColumnConstraints minWidth="100" prefWidth="120" hgrow="NEVER"/>
+          <ColumnConstraints hgrow="ALWAYS" minWidth="180"/>
+        </columnConstraints>
+
+        <!-- Nome -->
+        <Label text="Nome *:" GridPane.rowIndex="0"/>
+        <TextField fx:id="nomeField" promptText="Nome completo"
+            maxWidth="1.7976931348623157E308" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <!-- Login -->
+        <Label text="Login *:" GridPane.rowIndex="1"/>
+        <TextField fx:id="loginField" promptText="Nome de usuário"
+            maxWidth="1.7976931348623157E308" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <!-- Senha -->
+        <Label text="Senha *:" GridPane.rowIndex="2"/>
+        <PasswordField fx:id="senhaField" promptText="Senha"
+            maxWidth="1.7976931348623157E308" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <!-- Confirmar senha -->
+        <Label text="Confirmar *:" GridPane.rowIndex="3"/>
+        <PasswordField fx:id="confirmarSenhaField" promptText="Confirme a senha"
+            maxWidth="1.7976931348623157E308" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <!-- Perfil -->
+        <Label text="Perfil *:" GridPane.rowIndex="4"/>
+        <ComboBox fx:id="perfilComboBox" promptText="Selecione o perfil"
+            maxWidth="1.7976931348623157E308" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <!-- Ativo -->
+        <Label text="Status:" GridPane.rowIndex="5"/>
+        <CheckBox fx:id="ativoCheck" text="Usuário ativo" selected="true"
+            GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <!-- Descrição do perfil -->
+        <Label text="" GridPane.rowIndex="6"/>
+        <Label fx:id="perfilDescLabel" text="" wrapText="true"
+            style="-fx-text-fill:#666;-fx-font-size:11;"
+            maxWidth="1.7976931348623157E308"
+            GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <!-- Erro -->
+        <Label text="" GridPane.rowIndex="7"/>
+        <Label fx:id="erroLabel" text="" wrapText="true"
+            style="-fx-text-fill:#e74c3c;-fx-font-size:12;"
+            maxWidth="1.7976931348623157E308"
+            GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+      </GridPane>
+    </ScrollPane>
+  </center>
+
+  <bottom>
+    <HBox alignment="CENTER_RIGHT" spacing="10"
+        style="-fx-padding:12 24;-fx-border-color:#dee2e6;-fx-border-width:1 0 0 0;">
+      <Button fx:id="cancelarButton" text="Cancelar" prefWidth="100" prefHeight="36"
+          onAction="#cancelar"
+          style="-fx-background-color:#e74c3c;-fx-text-fill:white;-fx-background-radius:4;"/>
+      <Button fx:id="salvarButton" text="Salvar" prefWidth="100" prefHeight="36"
+          onAction="#salvar"
+          style="-fx-background-color:#27ae60;-fx-text-fill:white;-fx-font-weight:bold;-fx-background-radius:4;"/>
+    </HBox>
+  </bottom>
+</BorderPane>

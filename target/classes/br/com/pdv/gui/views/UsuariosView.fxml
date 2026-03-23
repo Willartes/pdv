@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="br.com.pdv.controller.UsuariosController"
+    minWidth="700" minHeight="500">
+
+  <!-- Topo -->
+  <top>
+    <VBox>
+      <HBox           style="-fx-background-color: #1b2a3b; -fx-padding: 8 15;" spacing="10" alignment="CENTER_LEFT">
+        <Label text="🏪 PDV" style="-fx-font-size:16; -fx-font-weight:bold; -fx-text-fill:white;"/>
+        <Pane HBox.hgrow="ALWAYS"/>
+        <Label fx:id="navUsuarioLabel" text="" style="-fx-text-fill:#aec6cf; -fx-font-size:11;"/>
+        <Button fx:id="navBtnMenu"       text="🏠 PDV"        onAction="#navMenu"
+            style="-fx-background-color:#2980b9;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnProdutos"   text="📦 Produtos"   onAction="#navProdutos"
+            style="-fx-background-color:#27ae60;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnClientes"   text="👥 Clientes"   onAction="#navClientes"
+            style="-fx-background-color:#8e44ad;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnUsuarios"   text="👤 Usuários"   onAction="#navUsuarios"
+            style="-fx-background-color:#16a085;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnRelatorios" text="📊 Relatórios" onAction="#navRelatorios"
+            style="-fx-background-color:#e67e22;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnSair"       text="Sair"          onAction="#navSair"
+            style="-fx-background-color:#c0392b;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        </HBox>
+      <HBox alignment="CENTER_RIGHT" style="-fx-padding:6 15;-fx-background-color:#f0f0f0;">
+        <Button fx:id="btnNovoUsuario" text="➕ Novo Usuário" onAction="#novoUsuario"
+            style="-fx-background-color:#27ae60;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;-fx-padding:6 12;"/>
+      </HBox>
+      <!-- Filtros -->
+      <HBox spacing="10" style="-fx-padding:8 15;-fx-background-color:#ecf0f1;">
+        <TextField fx:id="buscaField" promptText="Buscar por nome ou login..."
+            prefWidth="280" onKeyReleased="#filtrar"/>
+        <ComboBox fx:id="filtroPerfil" promptText="Todos os perfis" onAction="#filtrar"/>
+        <Button text="Limpar" onAction="#limparFiltro"
+            style="-fx-background-color:#95a5a6;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+      </HBox>
+    </VBox>
+  </top>
+
+  <!-- Tabela -->
+  <center>
+    <TableView fx:id="tabelaUsuarios" VBox.vgrow="ALWAYS"
+        maxHeight="1.7976931348623157E308"
+        style="-fx-background-color:white;">
+      <columns>
+        <TableColumn fx:id="colId"     text="ID"      prefWidth="50"  minWidth="40"/>
+        <TableColumn fx:id="colNome"   text="NOME"    prefWidth="200" minWidth="120"/>
+        <TableColumn fx:id="colLogin"  text="LOGIN"   prefWidth="130" minWidth="80"/>
+        <TableColumn fx:id="colPerfil" text="PERFIL"  prefWidth="120" minWidth="80"/>
+        <TableColumn fx:id="colAtivo"  text="ATIVO"   prefWidth="80"  minWidth="60"/>
+        <TableColumn fx:id="colAcoes"  text="AÇÕES"   prefWidth="160" minWidth="140"/>
+      </columns>
+      <columnResizePolicy>
+        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+      </columnResizePolicy>
+      <placeholder><Label text="Nenhum usuário cadastrado."/></placeholder>
+    </TableView>
+  </center>
+
+  <!-- Status bar -->
+  <bottom>
+    <HBox style="-fx-padding:6 15;-fx-background-color:#f8f9fa;-fx-border-color:#dee2e6;-fx-border-width:1 0 0 0;">
+      <Label fx:id="statusLabel" text="" style="-fx-text-fill:#666;-fx-font-size:12;"/>
+    </HBox>
+  </bottom>
+</BorderPane>

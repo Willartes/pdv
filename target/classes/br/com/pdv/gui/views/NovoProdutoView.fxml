@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="br.com.pdv.controller.NovoProdutoController"
+    minWidth="480.0" minHeight="400.0">
+
+  <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED"
+      AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+      AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+    <VBox spacing="8.0">
+      <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+
+      <Label text="Produto"><font><Font name="System Bold" size="16.0"/></font>
+        <VBox.margin><Insets bottom="4"/></VBox.margin></Label>
+
+      <TitledPane animated="false" text="Nome" expanded="true" maxWidth="1.7976931348623157E308">
+        <content><VBox spacing="5"><padding><Insets top="8" right="10" bottom="8" left="10"/></padding>
+          <TextField fx:id="nomeField" promptText="Nome do produto" maxWidth="1.7976931348623157E308"/>
+        </VBox></content></TitledPane>
+
+      <TitledPane animated="false" text="Descricao" expanded="false" maxWidth="1.7976931348623157E308">
+        <content><VBox spacing="5"><padding><Insets top="8" right="10" bottom="8" left="10"/></padding>
+          <TextArea fx:id="descricaoArea" prefHeight="70" promptText="Descricao detalhada" wrapText="true" maxWidth="1.7976931348623157E308"/>
+        </VBox></content></TitledPane>
+
+      <TitledPane animated="false" text="Tipo do Produto" expanded="false" maxWidth="1.7976931348623157E308">
+        <content><VBox spacing="5"><padding><Insets top="8" right="10" bottom="8" left="10"/></padding>
+          <ComboBox fx:id="tipoComboBox" promptText="Selecione" maxWidth="300"/>
+        </VBox></content></TitledPane>
+
+      <TitledPane animated="false" text="Classificacao" expanded="false" maxWidth="1.7976931348623157E308">
+        <content><VBox spacing="10"><padding><Insets top="8" right="10" bottom="8" left="10"/></padding>
+          <HBox spacing="10">
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Marca"/>
+              <HBox spacing="5">
+                <ComboBox fx:id="marcaComboBox" promptText="Selecione" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308"/>
+                <Button fx:id="novaMarcaButton" text="Novo" style="-fx-background-color:#2ecc71;-fx-text-fill:white;"/>
+              </HBox></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Subcategoria"/>
+              <HBox spacing="5">
+                <ComboBox fx:id="subcategoriaComboBox" promptText="Selecione" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308"/>
+                <Button fx:id="novaSubcategoriaButton" text="Novo" style="-fx-background-color:#2ecc71;-fx-text-fill:white;"/>
+              </HBox></VBox>
+          </HBox>
+          <HBox spacing="10">
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Data de Vencimento"/>
+              <DatePicker fx:id="vencimentoPicker" maxWidth="1.7976931348623157E308"/>
+            </VBox>
+            <VBox HBox.hgrow="ALWAYS"/>
+          </HBox>
+        </VBox></content></TitledPane>
+
+      <TitledPane animated="false" text="Unidade" expanded="false" maxWidth="1.7976931348623157E308">
+        <content><VBox spacing="5"><padding><Insets top="8" right="10" bottom="8" left="10"/></padding>
+          <TextField fx:id="unidadeField" promptText="UN" maxWidth="200"/>
+        </VBox></content></TitledPane>
+
+      <TitledPane animated="false" text="Categoria" expanded="true" maxWidth="1.7976931348623157E308">
+        <content><VBox spacing="5"><padding><Insets top="8" right="10" bottom="8" left="10"/></padding>
+          <HBox spacing="5">
+            <ComboBox fx:id="categoriaComboBox" promptText="Selecione" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308"/>
+            <Button fx:id="novaCategoriaButton" text="Novo" style="-fx-background-color:#2ecc71;-fx-text-fill:white;"/>
+          </HBox>
+        </VBox></content></TitledPane>
+
+      <TitledPane animated="false" text="Caracteristicas do Produto" expanded="true" maxWidth="1.7976931348623157E308">
+        <content><VBox spacing="10"><padding><Insets top="8" right="10" bottom="8" left="10"/></padding>
+          <HBox spacing="10">
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Codigo de Barras"/>
+              <TextField fx:id="codigoBarrasField" maxWidth="1.7976931348623157E308"/></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Codigo do Produto"/>
+              <TextField fx:id="codigoProdutoField" maxWidth="1.7976931348623157E308"/></VBox>
+          </HBox>
+          <HBox spacing="10">
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Cor"/>
+              <HBox spacing="5">
+                <ComboBox fx:id="corComboBox" promptText="Selecione" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308"/>
+                <Button fx:id="novaCorButton" text="+" style="-fx-background-color:#2ecc71;-fx-text-fill:white;"/>
+              </HBox></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Tamanho"/>
+              <HBox spacing="5">
+                <ComboBox fx:id="tamanhoComboBox" promptText="Selecione" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308"/>
+                <Button fx:id="novoTamanhoButton" text="+" style="-fx-background-color:#2ecc71;-fx-text-fill:white;"/>
+              </HBox></VBox>
+          </HBox>
+          <HBox spacing="10">
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Custo"/>
+              <TextField fx:id="custoField" promptText="0,00" maxWidth="1.7976931348623157E308"/></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Markup %"/>
+              <TextField fx:id="markupField" promptText="0,00" maxWidth="1.7976931348623157E308"/></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Valor"/>
+              <TextField fx:id="valorField" promptText="0,00" maxWidth="1.7976931348623157E308"/></VBox>
+          </HBox>
+          <HBox spacing="10">
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="CFOP"/>
+              <TextField fx:id="cfopField" promptText="5.102" maxWidth="1.7976931348623157E308"/></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="ICMS %"/>
+              <TextField fx:id="icmsField" promptText="0,00" maxWidth="1.7976931348623157E308"/></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="ICMS Sub %"/>
+              <TextField fx:id="icmsSubField" promptText="0,00" maxWidth="1.7976931348623157E308"/></VBox>
+          </HBox>
+          <HBox spacing="10">
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Estoque"/>
+              <TextField fx:id="estoqueField" promptText="0" maxWidth="1.7976931348623157E308"/></VBox>
+            <VBox HBox.hgrow="ALWAYS" spacing="4"><Label text="Estoque Minimo"/>
+              <TextField fx:id="estoqueMinField" promptText="0" maxWidth="1.7976931348623157E308"/></VBox>
+          </HBox>
+        </VBox></content></TitledPane>
+
+      <HBox alignment="CENTER_RIGHT" spacing="10">
+        <VBox.margin><Insets top="8"/></VBox.margin>
+        <Button fx:id="cancelarButton" text="Cancelar" prefWidth="100"
+            style="-fx-background-color:#e74c3c;-fx-text-fill:white;"/>
+        <Button fx:id="salvarButton" text="Salvar" prefWidth="100"
+            style="-fx-background-color:#3498db;-fx-text-fill:white;"/>
+      </HBox>
+    </VBox>
+  </ScrollPane>
+</AnchorPane>

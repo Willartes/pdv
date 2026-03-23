@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="br.com.pdv.controller.LoginController"
+    style="-fx-background-color: #1b2a3b;">
+
+  <VBox alignment="CENTER" spacing="0"
+      AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+      AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+    <!-- Card central -->
+    <VBox alignment="CENTER" spacing="20" maxWidth="380" minWidth="300"
+        style="-fx-background-color: white; -fx-background-radius: 12;
+               -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 20, 0, 0, 4);">
+      <padding><Insets top="40" right="40" bottom="36" left="40"/></padding>
+
+      <!-- Logo / Título -->
+      <VBox alignment="CENTER" spacing="4">
+        <Label text="PDV" style="-fx-font-size:42; -fx-font-weight:bold; -fx-text-fill:#1b5583;"/>
+        <Label text="Sistema de Ponto de Venda"
+            style="-fx-font-size:13; -fx-text-fill:#666;"/>
+      </VBox>
+
+      <!-- Separador -->
+      <Separator/>
+
+      <!-- Campos -->
+      <VBox spacing="14">
+        <VBox spacing="5">
+          <Label text="Usuário" style="-fx-font-size:12; -fx-text-fill:#444; -fx-font-weight:bold;"/>
+          <TextField fx:id="loginField" promptText="Digite seu login"
+              style="-fx-font-size:14; -fx-padding:8 12; -fx-background-radius:6;
+                     -fx-border-color:#ddd; -fx-border-radius:6;"
+              maxWidth="1.7976931348623157E308"/>
+        </VBox>
+        <VBox spacing="5">
+          <Label text="Senha" style="-fx-font-size:12; -fx-text-fill:#444; -fx-font-weight:bold;"/>
+          <PasswordField fx:id="senhaField" promptText="Digite sua senha"
+              style="-fx-font-size:14; -fx-padding:8 12; -fx-background-radius:6;
+                     -fx-border-color:#ddd; -fx-border-radius:6;"
+              maxWidth="1.7976931348623157E308"/>
+        </VBox>
+      </VBox>
+
+      <!-- Mensagem de erro -->
+      <Label fx:id="erroLabel" text=""
+          style="-fx-text-fill:#e74c3c; -fx-font-size:12;"
+          wrapText="true" maxWidth="1.7976931348623157E308"/>
+
+      <!-- Botão Entrar -->
+      <Button fx:id="entrarButton" text="ENTRAR" onAction="#fazerLogin"
+          maxWidth="1.7976931348623157E308" prefHeight="42"
+          style="-fx-background-color:#1b5583; -fx-text-fill:white;
+                 -fx-font-size:14; -fx-font-weight:bold; -fx-background-radius:6;
+                 -fx-cursor:hand;">
+        <font><Font name="System Bold" size="14"/></font>
+      </Button>
+
+      <!-- Versão -->
+      <Label fx:id="versaoLabel" text="v1.0"
+          style="-fx-text-fill:#aaa; -fx-font-size:11;"
+          maxWidth="1.7976931348623157E308" alignment="CENTER"/>
+    </VBox>
+  </VBox>
+</AnchorPane>

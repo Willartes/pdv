@@ -1,0 +1,5 @@
+br/com/pdv/DatabaseConnectionTest.class
+br/com/pdv/FormatUtilTest.class
+br/com/pdv/ProdutoModelTest.class
+br/com/pdv/VendaModelTest.class
+br/com/pdv/ProdutoDAOTest.class

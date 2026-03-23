@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="br.com.pdv.controller.NovoClienteController"
+    minWidth="500.0" minHeight="500.0">
+
+  <top>
+    <HBox alignment="CENTER">
+      <padding><Insets top="16" bottom="12" left="20" right="20"/></padding>
+      <Label text="Cadastro de Cliente">
+        <font><Font name="System Bold" size="20.0"/></font>
+      </Label>
+    </HBox>
+  </top>
+
+  <center>
+    <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED">
+      <GridPane hgap="10.0" vgap="12.0">
+        <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+        <columnConstraints>
+          <ColumnConstraints minWidth="100" prefWidth="130" maxWidth="160" hgrow="NEVER"/>
+          <ColumnConstraints hgrow="ALWAYS" minWidth="100"/>
+          <ColumnConstraints minWidth="100" prefWidth="130" maxWidth="160" hgrow="NEVER"/>
+          <ColumnConstraints hgrow="ALWAYS" minWidth="100"/>
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="36" vgrow="NEVER"/>
+          <RowConstraints minHeight="36" vgrow="NEVER"/>
+          <RowConstraints minHeight="36" vgrow="NEVER"/>
+          <RowConstraints minHeight="36" vgrow="NEVER"/>
+          <RowConstraints minHeight="36" vgrow="NEVER"/>
+          <RowConstraints minHeight="36" vgrow="NEVER"/>
+          <RowConstraints minHeight="80" vgrow="SOMETIMES"/>
+        </rowConstraints>
+        <children>
+          <!-- Row 0: Nome -->
+          <Label text="Nome *:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+          <TextField fx:id="nomeField" GridPane.rowIndex="0" GridPane.columnIndex="1" GridPane.columnSpan="3" maxWidth="1.7976931348623157E308"/>
+
+          <!-- Row 1: CPF / Data Nascimento -->
+          <Label text="CPF/CNPJ:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+          <TextField fx:id="cpfField" GridPane.rowIndex="1" GridPane.columnIndex="1" maxWidth="1.7976931348623157E308"/>
+          <Label text="Data Nascimento:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+          <DatePicker fx:id="dataNascimentoPicker" promptText="DD/MM/AAAA" GridPane.rowIndex="1" GridPane.columnIndex="3" maxWidth="1.7976931348623157E308"/>
+
+          <!-- Row 2: Celular / CEP -->
+          <Label text="Celular:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+          <TextField fx:id="celularField" GridPane.rowIndex="2" GridPane.columnIndex="1" maxWidth="1.7976931348623157E308"/>
+          <Label text="CEP:" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+          <TextField fx:id="cepField" GridPane.rowIndex="2" GridPane.columnIndex="3" maxWidth="1.7976931348623157E308"/>
+
+          <!-- Row 3: Email -->
+          <Label text="E-mail:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+          <TextField fx:id="emailField" GridPane.rowIndex="3" GridPane.columnIndex="1" GridPane.columnSpan="3" maxWidth="1.7976931348623157E308"/>
+
+          <!-- Row 4: Endereco / Bairro -->
+          <Label text="Endereco:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+          <TextField fx:id="enderecoField" GridPane.rowIndex="4" GridPane.columnIndex="1" maxWidth="1.7976931348623157E308"/>
+          <Label text="Bairro:" GridPane.rowIndex="4" GridPane.columnIndex="2"/>
+          <TextField fx:id="bairroField" GridPane.rowIndex="4" GridPane.columnIndex="3" maxWidth="1.7976931348623157E308"/>
+
+          <!-- Row 5: Cidade / Estado -->
+          <Label text="Cidade:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+          <TextField fx:id="cidadeField" GridPane.rowIndex="5" GridPane.columnIndex="1" maxWidth="1.7976931348623157E308"/>
+          <Label text="Estado:" GridPane.rowIndex="5" GridPane.columnIndex="2"/>
+          <TextField fx:id="estadoField" GridPane.rowIndex="5" GridPane.columnIndex="3" maxWidth="1.7976931348623157E308"/>
+
+          <!-- Row 6: Observacoes -->
+          <Label text="Observacoes:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+          <TextArea fx:id="observacaoArea" wrapText="true"
+              GridPane.rowIndex="6" GridPane.columnIndex="1" GridPane.columnSpan="3"
+              maxWidth="1.7976931348623157E308" maxHeight="1.7976931348623157E308"/>
+        </children>
+      </GridPane>
+    </ScrollPane>
+  </center>
+
+  <bottom>
+    <HBox alignment="CENTER_RIGHT" spacing="12">
+      <padding><Insets top="12" bottom="16" left="20" right="20"/></padding>
+      <Button fx:id="cancelarButton" text="Cancelar" prefWidth="110" prefHeight="36"
+          style="-fx-background-color:#e74c3c;-fx-text-fill:white;">
+        <font><Font size="13"/></font>
+      </Button>
+      <Button fx:id="salvarButton" text="Salvar" prefWidth="110" prefHeight="36"
+          style="-fx-background-color:#4CAF50;-fx-text-fill:white;">
+        <font><Font name="System Bold" size="13"/></font>
+      </Button>
+    </HBox>
+  </bottom>
+</BorderPane>

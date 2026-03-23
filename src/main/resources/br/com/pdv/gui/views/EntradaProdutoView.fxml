@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="br.com.pdv.controller.EntradaProdutoController"
+    minWidth="400.0" minHeight="280.0"
+    style="-fx-background-color: #f0f0f0;">
+
+  <VBox spacing="16"
+      AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+      AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+    <padding><Insets top="16" right="20" bottom="16" left="20"/></padding>
+
+    <!-- Header -->
+    <HBox alignment="CENTER_LEFT" spacing="10">
+      <Label text="Entrada do Produto" style="-fx-font-size:16;-fx-font-weight:bold;"/>
+      <Pane HBox.hgrow="ALWAYS"/>
+      <Button fx:id="closeButton" text="x" onAction="#fecharJanela"
+          style="-fx-background-color:transparent;-fx-font-size:16;"/>
+    </HBox>
+
+    <!-- Campos -->
+    <GridPane hgap="12" vgap="12">
+      <columnConstraints>
+        <ColumnConstraints minWidth="100" prefWidth="120" hgrow="NEVER"/>
+        <ColumnConstraints hgrow="ALWAYS" minWidth="120"/>
+      </columnConstraints>
+      <rowConstraints>
+        <RowConstraints minHeight="32" vgrow="NEVER"/>
+        <RowConstraints minHeight="32" vgrow="NEVER"/>
+        <RowConstraints minHeight="32" vgrow="NEVER"/>
+      </rowConstraints>
+
+      <Label text="Produto:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+      <TextField fx:id="produtoField" editable="false" maxWidth="1.7976931348623157E308"
+          GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+      <Label text="Quantidade:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+      <HBox spacing="6" GridPane.rowIndex="1" GridPane.columnIndex="1">
+        <TextField fx:id="quantidadeField" HBox.hgrow="ALWAYS" maxWidth="1.7976931348623157E308"/>
+        <Label fx:id="infoLabel" text="i" style="-fx-text-fill:#3498db;-fx-font-weight:bold;"/>
+      </HBox>
+
+      <Label text="Valor Unitario:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+      <TextField fx:id="valorUnitarioField" maxWidth="1.7976931348623157E308"
+          GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <!-- Custo + Markup -->
+    <HBox spacing="16">
+      <VBox HBox.hgrow="ALWAYS" spacing="4">
+        <Label text="Valor Custo:"/>
+        <TextField fx:id="valorCustoField" maxWidth="1.7976931348623157E308"/>
+      </VBox>
+      <VBox HBox.hgrow="ALWAYS" spacing="4">
+        <Label text="Markup:"/>
+        <TextField fx:id="markupField" maxWidth="1.7976931348623157E308"/>
+      </VBox>
+    </HBox>
+
+    <Pane VBox.vgrow="ALWAYS"/>
+
+    <!-- Botao Salvar -->
+    <HBox alignment="CENTER_RIGHT">
+      <Button fx:id="salvarButton" text="Salvar" defaultButton="true" onAction="#salvarEntrada"
+          prefWidth="100" prefHeight="34"
+          style="-fx-background-color:#27ae60;-fx-text-fill:white;"/>
+    </HBox>
+  </VBox>
+</AnchorPane>

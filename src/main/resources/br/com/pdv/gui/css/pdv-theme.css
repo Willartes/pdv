@@ -1,0 +1,189 @@
+/* ══════════════════════════════════════════════════════
+   PDV Theme - Tema moderno e consistente para o sistema
+   ══════════════════════════════════════════════════════ */
+
+/* ── Raiz / Variáveis ─────────────────────────────────── */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f0f2f5;
+}
+
+/* ── Botões principais ─────────────────────────────────── */
+.button {
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-cursor: hand;
+    -fx-padding: 6 14;
+    -fx-font-size: 13px;
+}
+.button:hover {
+    -fx-opacity: 0.88;
+}
+.button:pressed {
+    -fx-opacity: 0.75;
+    -fx-translate-y: 1px;
+}
+
+.btn-primary {
+    -fx-background-color: #2980b9;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.btn-success {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.btn-danger {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.btn-warning {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ── Campos de texto ──────────────────────────────────── */
+.text-field, .text-area, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1px;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+    -fx-padding: 5 8;
+}
+.text-field:focused, .text-area:focused, .combo-box:focused {
+    -fx-border-color: #2980b9;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(41,128,185,0.2), 4, 0, 0, 0);
+}
+
+/* ── Labels ───────────────────────────────────────────── */
+.label-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+.label-subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+}
+.label-muted {
+    -fx-text-fill: #7f8c8d;
+    -fx-font-size: 11px;
+}
+
+/* ── TableView ─────────────────────────────────────────── */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #dee2e6;
+    -fx-border-width: 1px;
+}
+.table-view .column-header {
+    -fx-background-color: #2c3e50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 5;
+}
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.table-row-cell {
+    -fx-border-color: transparent transparent #ecf0f1 transparent;
+    -fx-padding: 4;
+}
+.table-row-cell:odd {
+    -fx-background-color: #f8f9fa;
+}
+.table-row-cell:even {
+    -fx-background-color: white;
+}
+.table-row-cell:selected {
+    -fx-background-color: #d6eaf8;
+    -fx-text-fill: #2c3e50;
+}
+.table-row-cell:hover {
+    -fx-background-color: #ebf5fb;
+}
+
+/* ── Cards (Dashboard) ─────────────────────────────────── */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+.card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 12, 0, 0, 4);
+}
+
+/* ── Barra de Título ───────────────────────────────────── */
+.toolbar-main {
+    -fx-background-color: #1b2a3b;
+    -fx-padding: 8 15;
+}
+.toolbar-main .label {
+    -fx-text-fill: white;
+}
+
+/* ── Separadores ───────────────────────────────────────── */
+.separator .line {
+    -fx-border-color: #dee2e6;
+}
+
+/* ── Tab pane ──────────────────────────────────────────── */
+.tab-pane .tab {
+    -fx-background-color: #ecf0f1;
+    -fx-padding: 6 14;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: #2980b9;
+}
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ── Scroll pane ───────────────────────────────────────── */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ── Alerts / Dialog ───────────────────────────────────── */
+.dialog-pane {
+    -fx-background-color: white;
+}
+.dialog-pane .header-panel {
+    -fx-background-color: #2c3e50;
+}
+.dialog-pane .header-panel .label {
+    -fx-text-fill: white;
+}
+
+/* ── Status bar ────────────────────────────────────────── */
+.status-bar {
+    -fx-background-color: #dfe6e9;
+    -fx-padding: 4 10;
+}
+.status-bar .label {
+    -fx-text-fill: #7f8c8d;
+    -fx-font-size: 11px;
+}
+
+/* ── Estoque Baixo (highlight) ─────────────────────────── */
+.estoque-baixo {
+    -fx-background-color: #fadbd8 !important;
+    -fx-text-fill: #c0392b;
+}
+.estoque-ok {
+    -fx-text-fill: #27ae60;
+}

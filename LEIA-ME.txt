@@ -1,0 +1,16 @@
+PDV Sistema de Ponto de Venda - v1.4
+=====================================
+
+IMPORTANTE: Sempre use a versão mais recente e delete as anteriores.
+Se houver erro ao abrir Dashboard, certifique-se de:
+
+1. Usar ESTA pasta (pdv-javafx-v1.4), não uma pasta "backup"
+2. Executar: mvn clean javafx:run
+   (o "clean" apaga o target/ antigo)
+
+Usuários padrão:
+  admin    / admin123    (Administrador - acesso total)
+  gerente  / gerente123  (Gerente - PDV, Produtos, Clientes)
+  operador / op123       (Operador - somente PDV)
+
+Nota: delete o arquivo pdv.db se quiser resetar o banco de dados.

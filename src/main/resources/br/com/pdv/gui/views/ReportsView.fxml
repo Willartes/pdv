@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="br.com.pdv.controller.ReportsController"
+            prefHeight="600.0" prefWidth="900.0">
+
+    <!-- Barra superior -->
+    <top>
+        <VBox spacing="10.0" BorderPane.alignment="CENTER">
+            <children>
+                <HBox           style="-fx-background-color: #1b2a3b; -fx-padding: 8 15;" spacing="10" alignment="CENTER_LEFT">
+        <Label text="🏪 PDV" style="-fx-font-size:16; -fx-font-weight:bold; -fx-text-fill:white;"/>
+        <Pane HBox.hgrow="ALWAYS"/>
+        <Label fx:id="navUsuarioLabel" text="" style="-fx-text-fill:#aec6cf; -fx-font-size:11;"/>
+        <Button fx:id="navBtnMenu"       text="🏠 PDV"        onAction="#navMenu"
+            style="-fx-background-color:#2980b9;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnProdutos"   text="📦 Produtos"   onAction="#navProdutos"
+            style="-fx-background-color:#27ae60;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnClientes"   text="👥 Clientes"   onAction="#navClientes"
+            style="-fx-background-color:#8e44ad;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnUsuarios"   text="👤 Usuários"   onAction="#navUsuarios"
+            style="-fx-background-color:#16a085;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnRelatorios" text="📊 Relatórios" onAction="#navRelatorios"
+            style="-fx-background-color:#e67e22;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        <Button fx:id="navBtnSair"       text="Sair"          onAction="#navSair"
+            style="-fx-background-color:#c0392b;-fx-text-fill:white;-fx-cursor:hand;-fx-background-radius:4;"/>
+        </HBox>
+            </children>
+        </VBox>
+    </top>
+
+    <!-- Conteúdo principal -->
+    <center>
+        <SplitPane dividerPositions="0.3">
+            <!-- Painel esquerdo - Opções de relatório -->
+            <VBox spacing="10" style="-fx-padding: 10;">
+                <Label text="Tipo de Relatório" style="-fx-font-weight: bold;"/>
+                <ComboBox fx:id="reportTypeComboBox" maxWidth="Infinity"/>
+
+                <Label text="Período" style="-fx-font-weight: bold; -fx-padding: 10 0 0 0;"/>
+                <GridPane hgap="10" vgap="10">
+                    <Label text="Data Inicial:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <DatePicker fx:id="startDatePicker" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                    <Label text="Data Final:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                    <DatePicker fx:id="endDatePicker" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                </GridPane>
+
+                <Label text="Formato de Saída" style="-fx-font-weight: bold; -fx-padding: 10 0 0 0;"/>
+                <HBox spacing="10">
+                    <RadioButton fx:id="pdfFormatRadio" text="PDF" selected="true">
+                        <toggleGroup>
+                            <ToggleGroup fx:id="formatToggleGroup"/>
+                        </toggleGroup>
+                    </RadioButton>
+                    <RadioButton fx:id="textFormatRadio" text="Texto" toggleGroup="$formatToggleGroup"/>
+                </HBox>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+                <Button fx:id="generateButton" text="Gerar Relatório"
+                        maxWidth="Infinity"
+                        style="-fx-background-color: #3366cc; -fx-text-fill: white;"/>
+
+                <Button fx:id="saveButton" text="Salvar Relatório"
+                        maxWidth="Infinity"
+                        style="-fx-background-color: #33cc33; -fx-text-fill: white;"/>
+
+                <Button fx:id="printButton" text="Imprimir Relatório"
+                        maxWidth="Infinity"
+                        style="-fx-background-color: #ff9900; -fx-text-fill: white;"/>
+            </VBox>
+
+            <!-- Painel direito - Visualização do relatório -->
+            <VBox>
+                <TextArea fx:id="reportPreviewArea" VBox.vgrow="ALWAYS" editable="false" wrapText="true"/>
+            </VBox>
+        </SplitPane>
+    </center>
+</BorderPane>
